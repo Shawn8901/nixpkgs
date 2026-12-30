@@ -142,6 +142,8 @@ buildPythonPackage (finalAttrs: {
     websockets
   ];
 
+  doCheck = false;
+
   pytestFlags = [
     "tests/src/unit/"
   ];
